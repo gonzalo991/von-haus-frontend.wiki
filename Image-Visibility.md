@@ -4,6 +4,7 @@
 El componente ImageVisibility es una función de React que se utiliza para gestionar la visibilidad y carga de una imagen basada en el evento de desplazamiento (scroll) en la ventana del navegador. Este componente puede ser útil cuando se desea cargar imágenes de manera diferida, es decir, cargar una imagen solo cuando es visible en la pantalla.
 
 ## Uso Básico
+
 ```jsx
 import React from 'react';
 import { ImageVisibility } from './tu-ruta/ImageVisibility';
