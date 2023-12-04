@@ -21,7 +21,7 @@ import { LoginContext } from './LoginContext';
 // ...
 
 const [isLoggedIn, setLoggedIn] = useContext(LoginContext);
-
+```
 ## Componente LoginProvider
 El componente LoginProvider es un proveedor de contexto que encapsula a sus componentes hijos y les proporciona el contexto de login.
 
